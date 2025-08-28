@@ -1,0 +1,26 @@
+{
+  "files.exclude": {
+    ".dart_tool": true,
+    ".idea": true,
+    ".fvm": false,
+    "android": true,
+    "ios": true,
+    "linux": true,
+    "macos": true,
+    "web": true,
+    "windows": true,
+    ".metadata": true,
+    "watchcrunch.iml": true,
+    "widgetbook/.dart_tool": true,
+    "widgetbook/.idea": true,
+    "widgetbook/linux": true,
+    "widgetbook/macos": true,
+    "widgetbook/web": true,
+    "widgetbook/windows": true,
+    "*.iml": true,
+  },
+  "dart.lineLength": 120,
+  "editor.rulers": [
+    120
+  ],
+}
